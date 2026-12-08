@@ -1,0 +1,87 @@
+#banner{
+    display: flex;
+    background: rgb(200, 252, 252);
+    text-align: right;
+    padding: 5px 10px 5px 30px;
+}
+nav{
+    display: flex;
+    gap: 10px;
+    padding: 20px 40px;
+    margin-left: auto;
+}
+a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    color: rgb(69, 52, 12);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+a:hover{
+    background: goldenrod;
+}
+body{
+    background: rgb(224, 226, 201);
+    font-family: Arial, sans-serif;
+}
+h2{
+    color: rgb(69, 52, 12);
+    font-family: "Times New Roman", serif;
+    text-align: left;
+}
+h1{
+    color: rgb(69, 52, 12);
+    font-family: "Times New Roman", serif;
+    text-align: center;
+}
+h3{
+    color: rgb(69, 52, 12);
+    font-family: "Times New Roman", serif;
+    text-align: center;
+}
+p{
+    color: rgb(69, 52, 12);
+    text-align: center;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.product{
+    display: inline-block;
+    gap: 15px;
+}
+.product-image{
+    width: 300px;
+    height: 169px;
+    border-radius: 15px;
+}
+.box{
+    background: rgb(126, 174, 184);
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input, textarea{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(69, 52, 12);
+    font-family: Arial, sans-serif;
+}
+button{
+    background: goldenrod;
+    color: rgb(69, 52, 12);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
